@@ -1,9 +1,9 @@
-* * Sprint 0 :
+* Sprint 0 :
 [[https://ideaboardz.com/for/Sprint%20%2300/4592384][Tablero Sprint 0]]
-* * Sprint 1 :
+* Sprint 1 :
 [[https://ideaboardz.com/for/Sprint%20%2301/4592391][Tablero Sprint 1]]
 
-* *** Daily 02/08
+*** Daily 02/08
 Reunión 02/08.
 
 Sprint 1 : FRONT-END
