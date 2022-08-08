@@ -1,11 +1,10 @@
-Reunion 02/08.
+Reunión 02/08.
 
-Sprint 1 :
+Sprint 1 : FRONT-END
 
+css general : paleta de colores , botones. tamaños de texto y títulos. márgenes del footer y del nav UNIFICADOS A TODOS LOS COMPONENTES. Unificar anchos y margenes del body.(revisar todas las paginas).
 
-css general : paleta de colores , botones. tamaños de texto y titulos. margenes del footer y del nav UNIFICADOS A TODOS LOS COMPONENTES.unificar anchos y margenes del body.(revisar todas las paginas).
-
-BORRAR la funcion de edad , del home hacia registro.
+BORRAR la función de edad , del home hacia registro.
 X
 
 nav . agregar inicio. revisar menu hamburgesa no colapsa. logo a la izquierda y nav opciones a la derecha. juntar acceso y registro en una pagina cuenta.
@@ -14,7 +13,7 @@ footer : replicar los cambios del nav.
 
 INICIO : modificar la media query de la imagen "nuestros servicios".
 
-ACCESO :BORRAR IMAGEN QUE TE LLEVA AL INICIO. de acceso y registro.barra blanca de acceso quitar y dar espacio.
+ACCESO :BORRAR IMAGEN QUE TE LLEVA AL INICIO. de acceso y registro. Barra blanca de acceso quitar y dar espacio.
 
 REGISTRO : BORRAR IMAGEN QUE TE LLEVA AL INICIO. FLOR HACER FORMULARIO.
 
@@ -37,8 +36,8 @@ EMPEZAR VOTACION :
 modelo...https://www.mercadolibre.com.ar/#show-modal
 { 
   carrusel con ofertas.
-  metodos de pago con ventanas modales.
-  comenzar tu votacion.
+  métodos de pago con ventanas modales.
+  comenzar tu votación.
 }
 
 COMPRAR SERVIDOR APARTIR DEL SPRINT 3.
