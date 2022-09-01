@@ -32,3 +32,13 @@ EMPEZAR VOTACION :
 modelo...https://www.mercadolibre.com.ar/#show-modal { carrusel con ofertas. métodos de pago con ventanas modales. comenzar tu votación. }
 
 COMPRAR SERVIDOR APARTIR DEL SPRINT 3.
+
+** Sprint 03 :
+
+*** Planning 31/08/22
+1. revisar forms . (flor)/ sabado listo.
+2. installar angular material. (Hilario).domingo.
+3. dashboard. marcos. juan.
+4. grupo a : login y registro. flor.lucas.hilario.
+5. grupo b : dashboard. marcos.juan
+crear milestone. issues.
