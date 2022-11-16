@@ -1,8 +1,10 @@
-# Sprints paso a paso
+# Sprint - SCRUM
 
-## Introducción
+En esta sección se detallaran las ceremonias scrum que se realizaron correspondientes a cada sprint/SCRUM.
 
-En esta sección se detallaran las ceremonias scrum que se realizaron correspondientes a cada sprint.
+## 2022
+
+Sprint/SCRUM correspondientes al año 2022.
 
 ### Sprint #00
 
