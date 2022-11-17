@@ -2,5 +2,13 @@
 
 ### <h3 align="center">Esta es nuestra wiki del proyecto</h3>
 
+<br/>
+
+### Página principal del sitio
 
 <img src="http://imgfz.com/i/WuMNfDm.png" alt="pag-web" border="0">
+
+
+### Mapa del sitio
+
+![Imagen_Mapa_Sitio](http://imgfz.com/i/z65QrJY.jpeg)
