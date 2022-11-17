@@ -496,7 +496,7 @@ Al finalizar se realizó la retrospectiva correspondiente al sprint.
 ![Tablero Retrospectiva Sprint04](https://imgfz.com/i/y4wjqaL.png)
 
 
-
+<hr/>
 
 ## 🧐 Terminología
 
@@ -506,6 +506,9 @@ Al finalizar se realizó la retrospectiva correspondiente al sprint.
 
 👉 DB :  Database (refiere a la Base de datos).
 
+👉 PC :  Personal computer (refiere a una computadora).
+
+<hr/>
 
 ## 🌱 Finalizaciones a futuro
 
