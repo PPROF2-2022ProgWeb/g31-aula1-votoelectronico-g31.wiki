@@ -158,9 +158,8 @@ eficientemente el tiempo haciendo este proceso una única vez.
 |                      |     proyecto.                                               |
 |                      |   - Juan y Lucas crearon la página de ecommerce.            |
 |                      |   - Florencia creó la página de error.                      |
-|                      |       Grupo, nos encargamos tanto del testeo como de        |
-|                      |       los arreglos para su solución mediante reunión de     |
-|                      |       meet.                                                 |
+|                      |   - Grupo, nos encargamos tanto del testeo como de los      |
+|                      |     arreglos para su solución mediante reunión de  meet.    |
 |                      |                                                             |
 | Calendario           |   - 27/06/2022 a 08/08/2022.                                |
 |                      |                                                             |
@@ -214,30 +213,20 @@ Al finalizar se realizó la retrospectiva correspondiente al sprint.
 ### 👯 Definir Scrum Master del sprint
 
 
-👉 Por medio de un meet decidimos de mutuo acuerdo que el encargado de este rol sea Hilario Iñigo Menendez Picossi.
+👉 Por medio de un meet decidimos de mutuo acuerdo que el encargado de este rol sea María Florencia Bravo Corvalan.
 
 <hr/>
 
 ### 📝 Datos del Sprint
 
 
-- Implementamos al proyecto Angular como fue requerido.
+- Se hizo una revisión completa de la DB del proyecto anterior, se modificó y actualizó con los requerimientos
+actuales del ecommerce requeridos.
 
-- Se revisó estructura web semántica y RWD. Se ajustaron configuraciones para que las nuevas paginas
-funcionaran correctamente en todos los tamaños de pantalla. Se revisó nuevamente todo el sitio quedando sin
-problemas en este apartado solicitado. *Apartado solicitado en Sprint#00 pero se incluyó aquí para manejar mas
-eficientemente el tiempo haciendo este proceso una única vez.
+- Se agregaron DER y Modelo relacional. Se hicieron nuevas gráficas para mostrar el estado del proyecto.
 
-- Se agregó página ecommerce. Todavía está en construcción, pero, está con funcionalidades básicas.
-
-- Se implementaron mejoras:
-
-                            • Página personalizada para error al mostrar página no encontrada.
-
-                            • Correcciones a errores menores como colores de botones y tipografías de letra.
-
-                            • Se agregaron accesos al menú del header y footer para la nueva página del ecommerce.
-
+- Se agregaron diagramas de clases y casos de uso solicitados luego de que cada integrante propusiera distintas
+variantes y mediante reunión grupal se dispuso uno juntando las visiones de todos para tal entrega.
 
 <hr/>
 
@@ -248,27 +237,19 @@ eficientemente el tiempo haciendo este proceso una única vez.
 | N° Sprint            |                             02                              |
 | -------------------- | ------------------------------------------------------------|
 |                      |                                                             |
-| Sprint Backlog       |   - Implementamos Angular en todo el proyecto.              |
-|                      |   - Se agregó página ecommerce.                             |
-|                      |   - Se agregó página de error.                              |
-|                      |   - Se corrigieron errores menores.                         |
-|                      |   - Se agregaron accesos en menú del ecommerce.             |
-|                      |   - Se agregó Kanban del actual proyecto.                   |
-|                      |                                                             |
-|                      |                                                             |
-| Responsabilidades    |   - Hilario, Florencia y Lucas agregaron angular al         | 
+| Sprint Backlog       |   - Revisión y actualización de la DB adecuada al actual    |
 |                      |     proyecto.                                               |
-|                      |   - Juan y Lucas crearon la página de ecommerce.            |
-|                      |   - Florencia creó la página de error.                      |
-|                      |       Grupo, nos encargamos tanto del testeo como de        |
-|                      |       los arreglos para su solución mediante reunión de     |
-|                      |       meet.                                                 |
+|                      |   - Se agregaron DER y Modelo relacional.                   |
 |                      |                                                             |
-| Calendario           |   - 27/06/2022 a 08/08/2022.                                |
+| Responsabilidades    |   - Marcos y Juan se encargaron de la DB                    | 
+|                      |   - En grupo se testeó la nueva DB.                         |
+|                      |   - Diagramas individuales y mediante meet grupal luego     |
+|                      |     se hizo uno para presentar para el proyecto.            |
 |                      |                                                             |
-| Inconvenientes       |   -  El tiempo no fue óptimo en la aplicación de angular    |
-|                      |      al proyecto debido a la falta de experiencia en este   |
-|                      |      apartado.                                              |
+| Calendario           |   - 15/08/2022 a 29/08/2022.                                |
+|                      |                                                             |
+| Inconvenientes       |   - Problema al identificar posición de tablas. Se          |
+|                      |     solucionó luego de largas discusiones sobre el tema.    |
 |                      |                                                             |
 
 
@@ -276,31 +257,25 @@ eficientemente el tiempo haciendo este proceso una única vez.
 
 ### 📝 Planning Sprint #02
 
-👉 En esta primera reunión del nuevo sprint el grupo repasó el proyecto en su estado al día y el requerimiento que se
-solicitó para la entrega. Al finalizar este paso se empezó la organización de cómo se iba a hacer (para más detalles al
-inicio del sprint se encuentran las descripciones pertinentes de lo tratado). Esta reunión tuvo una duración
-aproximada de 4hs.
+👉 Para la entrega de este sprint se evaluó el contenido de la entrega en grupo y se separaron actividades pendientes y los referentes al Sprint #02 (más detalles en el inicio del Sprint#02).
+La reunión duro aproximadamente 2hs.
 
 
 <hr/>
 
 ### 📝 Daily Sprint #02
 
-👉 Por motivos de tiempo, no pudimos tener reuniones diarias, por lo tanto, decidimos que esta ceremonia se lleve a
-cabo semanalmente. Aclarado esto, en este sprint tuvimos varias reuniones debido a la inclusión de la nueva
-tecnología de Angular al proyecto y la inclusión de la revisión de el correcto funcionamiento de todo el código.
-Gracias a estas reuniones pudimos solucionar varios problemas con css, angular y Bootstrap.
-Luego de haber completado todos los objetivos se procedió a la siguiente fase.
+👉 El contenido de este sprint fue chico así que bastaron 2 reuniones, una para el planeamiento y otra para juntar los
+gráficos individuales y hacer uno grupal para presentar.
 
 
 <hr/>
 
 ### 📝 Review Sprint #02
 
-👉 Se programó otro meet con el fin de hacer un cierre del sprint en el cual se dialogó en equipo sobre las
-características actuales del proyecto y posibles mejoras en el frontend (cambiar de lugar funciones,
-acondicionamiento de pagina “sobre”, “carrito”, mejoras en formularios, headers y footers).
-Al finalizar se realizó la retrospectiva correspondiente al sprint.
+👉 Como siempre, antes de la entrega, tuvimos una reunión de cierre del sprint en la cual se hizo referencia a el estado
+del proyecto globalmente (paginas sin terminar, mover funciones, cambiar tipos y tamaños de letra del sitio), posibles
+mejoras (actualización de algunos gráficos de la página principal) y una retrospectiva del sprint.
 
 
 <hr/>
