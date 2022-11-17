@@ -207,19 +207,314 @@ Al finalizar se realizó la retrospectiva correspondiente al sprint.
 
 ![Tablero Retrospectiva Sprint01](http://imgfz.com/i/HaT5dMf.png)
 
-
+<hr/>
 
 ## 📝 Sprint #02
 
-Detalles
+### 👯 Definir Scrum Master del sprint
+
+
+👉 Por medio de un meet decidimos de mutuo acuerdo que el encargado de este rol sea Hilario Iñigo Menendez Picossi.
+
+<hr/>
+
+### 📄 Datos del Sprint
+
+
+- Implementamos al proyecto Angular como fue requerido.
+
+- Se revisó estructura web semántica y RWD. Se ajustaron configuraciones para que las nuevas paginas
+funcionaran correctamente en todos los tamaños de pantalla. Se revisó nuevamente todo el sitio quedando sin
+problemas en este apartado solicitado. *Apartado solicitado en Sprint#00 pero se incluyó aquí para manejar mas
+eficientemente el tiempo haciendo este proceso una única vez.
+
+- Se agregó página ecommerce. Todavía está en construcción, pero, está con funcionalidades básicas.
+
+- Se implementaron mejoras:
+
+                            • Página personalizada para error al mostrar página no encontrada.
+
+                            • Correcciones a errores menores como colores de botones y tipografías de letra.
+
+                            • Se agregaron accesos al menú del header y footer para la nueva página del ecommerce.
+
+
+<hr/>
+
+### 📝 Resumen Sprint #02
+
+
+
+| N° Sprint            |                             02                              |
+| -------------------- | ------------------------------------------------------------|
+|                      |                                                             |
+| Sprint Backlog       |   - Implementamos Angular en todo el proyecto.              |
+|                      |   - Se agregó página ecommerce.                             |
+|                      |   - Se agregó página de error.                              |
+|                      |   - Se corrigieron errores menores.                         |
+|                      |   - Se agregaron accesos en menú del ecommerce.             |
+|                      |   - Se agregó Kanban del actual proyecto.                   |
+|                      |                                                             |
+|                      |                                                             |
+| Responsabilidades    |   - Hilario, Florencia y Lucas agregaron angular al         | 
+|                      |     proyecto.                                               |
+|                      |   - Juan y Lucas crearon la página de ecommerce.            |
+|                      |   - Florencia creó la página de error.                      |
+|                      |       Grupo, nos encargamos tanto del testeo como de        |
+|                      |       los arreglos para su solución mediante reunión de     |
+|                      |       meet.                                                 |
+|                      |                                                             |
+| Calendario           |   - 27/06/2022 a 08/08/2022.                                |
+|                      |                                                             |
+| Inconvenientes       |   -  El tiempo no fue óptimo en la aplicación de angular    |
+|                      |      al proyecto debido a la falta de experiencia en este   |
+|                      |      apartado.                                              |
+|                      |                                                             |
+
+
+<hr/>
+
+### 📝 Planning Sprint #02
+
+👉 En esta primera reunión del nuevo sprint el grupo repasó el proyecto en su estado al día y el requerimiento que se
+solicitó para la entrega. Al finalizar este paso se empezó la organización de cómo se iba a hacer (para más detalles al
+inicio del sprint se encuentran las descripciones pertinentes de lo tratado). Esta reunión tuvo una duración
+aproximada de 4hs.
+
+
+<hr/>
+
+### 📝 Daily Sprint #02
+
+👉 Por motivos de tiempo, no pudimos tener reuniones diarias, por lo tanto, decidimos que esta ceremonia se lleve a
+cabo semanalmente. Aclarado esto, en este sprint tuvimos varias reuniones debido a la inclusión de la nueva
+tecnología de Angular al proyecto y la inclusión de la revisión de el correcto funcionamiento de todo el código.
+Gracias a estas reuniones pudimos solucionar varios problemas con css, angular y Bootstrap.
+Luego de haber completado todos los objetivos se procedió a la siguiente fase.
+
+
+<hr/>
+
+### 📝 Review Sprint #02
+
+👉 Se programó otro meet con el fin de hacer un cierre del sprint en el cual se dialogó en equipo sobre las
+características actuales del proyecto y posibles mejoras en el frontend (cambiar de lugar funciones,
+acondicionamiento de pagina “sobre”, “carrito”, mejoras en formularios, headers y footers).
+Al finalizar se realizó la retrospectiva correspondiente al sprint.
+
+
+<hr/>
+
+### 📝 Retrospectiva Sprint #02
+
+![Tablero Retrospectiva Sprint02](http://imgfz.com/i/E79Mz4X.png)
+
+<hr/>
 
 ## 📝 Sprint #03
 
-Detalles
+### 👯 Definir Scrum Master del sprint
+
+
+👉 Por medio de un meet decidimos de mutuo acuerdo que el encargado de este rol sea Hilario Iñigo Menendez Picossi.
+
+<hr/>
+
+### 📄 Datos del Sprint
+
+
+- Implementamos al proyecto Angular como fue requerido.
+
+- Se revisó estructura web semántica y RWD. Se ajustaron configuraciones para que las nuevas paginas
+funcionaran correctamente en todos los tamaños de pantalla. Se revisó nuevamente todo el sitio quedando sin
+problemas en este apartado solicitado. *Apartado solicitado en Sprint#00 pero se incluyó aquí para manejar mas
+eficientemente el tiempo haciendo este proceso una única vez.
+
+- Se agregó página ecommerce. Todavía está en construcción, pero, está con funcionalidades básicas.
+
+- Se implementaron mejoras:
+
+                            • Página personalizada para error al mostrar página no encontrada.
+
+                            • Correcciones a errores menores como colores de botones y tipografías de letra.
+
+                            • Se agregaron accesos al menú del header y footer para la nueva página del ecommerce.
+
+
+<hr/>
+
+### 📝 Resumen Sprint #03
+
+
+
+| N° Sprint            |                             03                              |
+| -------------------- | ------------------------------------------------------------|
+|                      |                                                             |
+| Sprint Backlog       |   - Implementamos Angular en todo el proyecto.              |
+|                      |   - Se agregó página ecommerce.                             |
+|                      |   - Se agregó página de error.                              |
+|                      |   - Se corrigieron errores menores.                         |
+|                      |   - Se agregaron accesos en menú del ecommerce.             |
+|                      |   - Se agregó Kanban del actual proyecto.                   |
+|                      |                                                             |
+|                      |                                                             |
+| Responsabilidades    |   - Hilario, Florencia y Lucas agregaron angular al         | 
+|                      |     proyecto.                                               |
+|                      |   - Juan y Lucas crearon la página de ecommerce.            |
+|                      |   - Florencia creó la página de error.                      |
+|                      |       Grupo, nos encargamos tanto del testeo como de        |
+|                      |       los arreglos para su solución mediante reunión de     |
+|                      |       meet.                                                 |
+|                      |                                                             |
+| Calendario           |   - 27/06/2022 a 08/08/2022.                                |
+|                      |                                                             |
+| Inconvenientes       |   -  El tiempo no fue óptimo en la aplicación de angular    |
+|                      |      al proyecto debido a la falta de experiencia en este   |
+|                      |      apartado.                                              |
+|                      |                                                             |
+
+
+<hr/>
+
+### 📝 Planning Sprint #03
+
+👉 En esta primera reunión del nuevo sprint el grupo repasó el proyecto en su estado al día y el requerimiento que se
+solicitó para la entrega. Al finalizar este paso se empezó la organización de cómo se iba a hacer (para más detalles al
+inicio del sprint se encuentran las descripciones pertinentes de lo tratado). Esta reunión tuvo una duración
+aproximada de 4hs.
+
+
+<hr/>
+
+### 📝 Daily Sprint #03
+
+👉 Por motivos de tiempo, no pudimos tener reuniones diarias, por lo tanto, decidimos que esta ceremonia se lleve a
+cabo semanalmente. Aclarado esto, en este sprint tuvimos varias reuniones debido a la inclusión de la nueva
+tecnología de Angular al proyecto y la inclusión de la revisión de el correcto funcionamiento de todo el código.
+Gracias a estas reuniones pudimos solucionar varios problemas con css, angular y Bootstrap.
+Luego de haber completado todos los objetivos se procedió a la siguiente fase.
+
+
+<hr/>
+
+### 📝 Review Sprint #03
+
+👉 Se programó otro meet con el fin de hacer un cierre del sprint en el cual se dialogó en equipo sobre las
+características actuales del proyecto y posibles mejoras en el frontend (cambiar de lugar funciones,
+acondicionamiento de pagina “sobre”, “carrito”, mejoras en formularios, headers y footers).
+Al finalizar se realizó la retrospectiva correspondiente al sprint.
+
+
+<hr/>
+
+### 📝 Retrospectiva Sprint #03
+
+![Tablero Retrospectiva Sprint03](http://imgfz.com/i/eatPSxp.png)
+
+<hr/>
 
 ## 📝 Sprint #04
 
-Detalles
+### 👯 Definir Scrum Master del sprint
+
+
+👉 Por medio de un meet decidimos de mutuo acuerdo que el encargado de este rol sea Hilario Iñigo Menendez Picossi.
+
+<hr/>
+
+### 📄 Datos del Sprint
+
+
+- Implementamos al proyecto Angular como fue requerido.
+
+- Se revisó estructura web semántica y RWD. Se ajustaron configuraciones para que las nuevas paginas
+funcionaran correctamente en todos los tamaños de pantalla. Se revisó nuevamente todo el sitio quedando sin
+problemas en este apartado solicitado. *Apartado solicitado en Sprint#00 pero se incluyó aquí para manejar mas
+eficientemente el tiempo haciendo este proceso una única vez.
+
+- Se agregó página ecommerce. Todavía está en construcción, pero, está con funcionalidades básicas.
+
+- Se implementaron mejoras:
+
+                            • Página personalizada para error al mostrar página no encontrada.
+
+                            • Correcciones a errores menores como colores de botones y tipografías de letra.
+
+                            • Se agregaron accesos al menú del header y footer para la nueva página del ecommerce.
+
+
+<hr/>
+
+### 📝 Resumen Sprint #04
+
+
+
+| N° Sprint            |                             04                              |
+| -------------------- | ------------------------------------------------------------|
+|                      |                                                             |
+| Sprint Backlog       |   - Implementamos Angular en todo el proyecto.              |
+|                      |   - Se agregó página ecommerce.                             |
+|                      |   - Se agregó página de error.                              |
+|                      |   - Se corrigieron errores menores.                         |
+|                      |   - Se agregaron accesos en menú del ecommerce.             |
+|                      |   - Se agregó Kanban del actual proyecto.                   |
+|                      |                                                             |
+|                      |                                                             |
+| Responsabilidades    |   - Hilario, Florencia y Lucas agregaron angular al         | 
+|                      |     proyecto.                                               |
+|                      |   - Juan y Lucas crearon la página de ecommerce.            |
+|                      |   - Florencia creó la página de error.                      |
+|                      |       Grupo, nos encargamos tanto del testeo como de        |
+|                      |       los arreglos para su solución mediante reunión de     |
+|                      |       meet.                                                 |
+|                      |                                                             |
+| Calendario           |   - 27/06/2022 a 08/08/2022.                                |
+|                      |                                                             |
+| Inconvenientes       |   -  El tiempo no fue óptimo en la aplicación de angular    |
+|                      |      al proyecto debido a la falta de experiencia en este   |
+|                      |      apartado.                                              |
+|                      |                                                             |
+
+
+<hr/>
+
+### 📝 Planning Sprint #04
+
+👉 En esta primera reunión del nuevo sprint el grupo repasó el proyecto en su estado al día y el requerimiento que se
+solicitó para la entrega. Al finalizar este paso se empezó la organización de cómo se iba a hacer (para más detalles al
+inicio del sprint se encuentran las descripciones pertinentes de lo tratado). Esta reunión tuvo una duración
+aproximada de 4hs.
+
+
+<hr/>
+
+### 📝 Daily Sprint #04
+
+👉 Por motivos de tiempo, no pudimos tener reuniones diarias, por lo tanto, decidimos que esta ceremonia se lleve a
+cabo semanalmente. Aclarado esto, en este sprint tuvimos varias reuniones debido a la inclusión de la nueva
+tecnología de Angular al proyecto y la inclusión de la revisión de el correcto funcionamiento de todo el código.
+Gracias a estas reuniones pudimos solucionar varios problemas con css, angular y Bootstrap.
+Luego de haber completado todos los objetivos se procedió a la siguiente fase.
+
+
+<hr/>
+
+### 📝 Review Sprint #04
+
+👉 Se programó otro meet con el fin de hacer un cierre del sprint en el cual se dialogó en equipo sobre las
+características actuales del proyecto y posibles mejoras en el frontend (cambiar de lugar funciones,
+acondicionamiento de pagina “sobre”, “carrito”, mejoras en formularios, headers y footers).
+Al finalizar se realizó la retrospectiva correspondiente al sprint.
+
+
+<hr/>
+
+### 📝 Retrospectiva Sprint #04
+
+![Tablero Retrospectiva Sprint04](https://imgfz.com/i/y4wjqaL.png)
+
+
+
 
 ## 🧐 Terminología
 
