@@ -1,13 +1,13 @@
 # [Voto Electrónico] Estructura de equipo
 
 
-| Rol                | Nombre Completo                | Email   |
-| ------------------ | ------------------------------ | ------- |
-| Developer          | Hilario Iñigo Menéndez Picossi | [Email] |
-| Developer          | Marcos Javier Gómez            | [Email] |
-| Developer          | Maria Florencia Corvalán       | [Email] |
-| Developer          | Juan Ortega                    | [Email] |
-| Developer          | Lucas Bartolone                | [Email] |
+| Rol                     | Nombre Completo                | GitHub                                                                        |
+| ----------------------- | ------------------------------ | ----------------------------------------------------------------------------  |
+| Developer  Fullstack    | Hilario Iñigo Menéndez Picossi | [GitHub Hilario](https://github.com/hpicossi)                    |
+| Developer  Fullstack    | Marcos Javier Gómez            | [GitHub Marcos](https://github.com/wesborland-github)  |
+| Developer  Fullstack    | Maria Florencia Corvalán       | [GitHub Flor](https://github.com/FlorenciaCorvalan)  |
+| Developer  Fullstack    | Juan Ortega                    | [GitHub Juan](https://github.com/Full-Juan-Ortega)   |
+| Developer  Fullstack    | Lucas Bartolone                | [GitHub Lucas](https://github.com/LucasBartolone)        |
 
 
 ## Lenguajes y Herramientas utilizadas
@@ -17,5 +17,6 @@
 ## Responsabilidades
 
 
-### Scrum Master - Juan Ortega
+### Scrum Master
 
+<p>Nuestro scrum master fue cambiando de acuerdo al Sprint del proyecto, todos cumplimos ese rol, para mas detalle sobre el scrum master actual y pasado ver detalles de cada sprint en la wiki o el ieee830 del proyecto en el apartado dedicado a los sprints.</p>
