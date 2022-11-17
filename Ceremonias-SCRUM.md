@@ -291,29 +291,23 @@ mejoras (actualización de algunos gráficos de la página principal) y una retr
 ### 👯 Definir Scrum Master del sprint
 
 
-👉 Por medio de un meet decidimos de mutuo acuerdo que el encargado de este rol sea Hilario Iñigo Menendez Picossi.
+👉 Por medio de un meet decidimos de mutuo acuerdo que el encargado de este rol sea Marcos Gómez.
 
 <hr/>
 
 ### 📝 Datos del Sprint
 
 
-- Implementamos al proyecto Angular como fue requerido.
+- Se dividieron grupos para el completado de las actividades solicitadas y para mejor organización del tiempo. Un
+grupo se encargó del login y registro y otro del dashboard.
 
-- Se revisó estructura web semántica y RWD. Se ajustaron configuraciones para que las nuevas paginas
-funcionaran correctamente en todos los tamaños de pantalla. Se revisó nuevamente todo el sitio quedando sin
-problemas en este apartado solicitado. *Apartado solicitado en Sprint#00 pero se incluyó aquí para manejar mas
-eficientemente el tiempo haciendo este proceso una única vez.
+- Para el dashboard se utilizó “chart.js” y “ng2-charts” para implementar gráficos interactivos y que en un futuro se
+puedan aplicar al usuario. El resto del dashboard fue programado con css y Bootstrap. El dashboard tiene
+responsive web design para todo tipo de pantallas.
 
-- Se agregó página ecommerce. Todavía está en construcción, pero, está con funcionalidades básicas.
+- El login y registro está funcionando. Utilizamos “Intellij IDEA” para programar el apartado backend.
 
-- Se implementaron mejoras:
-
-                            • Página personalizada para error al mostrar página no encontrada.
-
-                            • Correcciones a errores menores como colores de botones y tipografías de letra.
-
-                            • Se agregaron accesos al menú del header y footer para la nueva página del ecommerce.
+- En el registro de usuarios se quitaron datos que no tienen función en el proyecto actual y futuro (DNI, Ubicación).
 
 
 <hr/>
@@ -325,59 +319,72 @@ eficientemente el tiempo haciendo este proceso una única vez.
 | N° Sprint            |                             03                              |
 | -------------------- | ------------------------------------------------------------|
 |                      |                                                             |
-| Sprint Backlog       |   - Implementamos Angular en todo el proyecto.              |
-|                      |   - Se agregó página ecommerce.                             |
-|                      |   - Se agregó página de error.                              |
-|                      |   - Se corrigieron errores menores.                         |
-|                      |   - Se agregaron accesos en menú del ecommerce.             |
-|                      |   - Se agregó Kanban del actual proyecto.                   |
+| Sprint Backlog       |   - Se agrego backend para el login y registro de           |
+|                      |     usuarios.                                               |
+|                      |   - Se diseño Dashboard y se plantearon componentes         |
+|                      |     necesarios para el mismo.                               |
 |                      |                                                             |
 |                      |                                                             |
-| Responsabilidades    |   - Hilario, Florencia y Lucas agregaron angular al         | 
-|                      |     proyecto.                                               |
-|                      |   - Juan y Lucas crearon la página de ecommerce.            |
-|                      |   - Florencia creó la página de error.                      |
-|                      |       Grupo, nos encargamos tanto del testeo como de        |
-|                      |       los arreglos para su solución mediante reunión de     |
-|                      |       meet.                                                 |
+| Responsabilidades    |   - Marcos y Juan se encargaron el dashboard.               | 
+|                      |   - Flor, Lucas e Hilario se encargaron del login y         |
+|                      |     registro.                                               |
+|                      |   - En grupo se hizo testing de cada aspecto luego y su     |
+|                      |     correcto funcionamiento.                                |
 |                      |                                                             |
-| Calendario           |   - 27/06/2022 a 08/08/2022.                                |
+| Calendario           |   - 29/08/2022 a 19/09/2022.                                |
 |                      |                                                             |
-| Inconvenientes       |   -  El tiempo no fue óptimo en la aplicación de angular    |
-|                      |      al proyecto debido a la falta de experiencia en este   |
-|                      |      apartado.                                              |
+| Inconvenientes       |   -  En el dashboard tuvimos un error en la  implementación |
+|                      |      del front que decía “Cannot read properties of         |
+|                      |      undefined (reading 'kind')”, luego de probar varias    |
+|                      |      veces, se encontró que en github de angular existe una |
+|                      |      issue anunciada con este error en su última versión,   |
+|                      |      al empezar con el front de este sprint actualizamos    |
+|                      |      todo lo referido al proyecto y ahi empezo el error.    |
+|                      |      Se solucionó actualizando todo excepto el CDK de       |
+|                      |      angular.                                               |
 |                      |                                                             |
-
+|                      |   -  Para el apartado backend hubo errores en la            |
+|                      |      implementación de seguridad con token ya que rechazaba |
+|                      |      credenciales, aunque fueran correctas.                 |
+|                      |   -  Errores varios de “Cors” en el backend al enviar datos |
+|                      |      desde el login hacia la api.                           |
+|                      |   -  Errores menores al cargar el backend en otras pc por   |
+|                      |      dependencias que faltaban.                             |
+|                      |                                                             |
 
 <hr/>
 
 ### 📝 Planning Sprint #03
 
-👉 En esta primera reunión del nuevo sprint el grupo repasó el proyecto en su estado al día y el requerimiento que se
-solicitó para la entrega. Al finalizar este paso se empezó la organización de cómo se iba a hacer (para más detalles al
-inicio del sprint se encuentran las descripciones pertinentes de lo tratado). Esta reunión tuvo una duración
-aproximada de 4hs.
+👉 Se evaluó en grupo el contenido y se dividieron en 2 temas, la parte Frontend que comprende el dashboard y la parte
+Backend que abarca el login y registro. En base a esta división se procedió a dividir grupos de trabajo para mayor
+agilización del sprint, para el Front se hizo un grupo de 2 personas y para el Back uno de 3 personas (detalles en el
+cuadro de arriba).
+Esta reunión duró aproximadamente 3hs.
 
 
 <hr/>
 
 ### 📝 Daily Sprint #03
 
-👉 Por motivos de tiempo, no pudimos tener reuniones diarias, por lo tanto, decidimos que esta ceremonia se lleve a
-cabo semanalmente. Aclarado esto, en este sprint tuvimos varias reuniones debido a la inclusión de la nueva
-tecnología de Angular al proyecto y la inclusión de la revisión de el correcto funcionamiento de todo el código.
-Gracias a estas reuniones pudimos solucionar varios problemas con css, angular y Bootstrap.
-Luego de haber completado todos los objetivos se procedió a la siguiente fase.
+👉 El contenido de este sprint fue chico así que bastaron 2 reuniones, una para el planeamiento y otra para juntar los
+gráficos individuales y hacer uno grupal para presentar.
+En este sprint se necesitaron más reuniones, en total fueron unas 4 en grupo y en los grupos de Front y Back 3 y 5
+respectivamente.
+La primera reunión grupal fue para ver el estado del proyecto y formación de grupos de trabajo. La segunda fue para
+organizarnos en plazos de entrega y días de trabajo. La tercera y cuarta fueron al final del Sprint para solucionar
+problemas de ejecución y preparar todo lo referente a la entrega.
+En cuanto a las reuniones grupales fueron para trabajar en grupo en base al tema que se tenía que resolver.
 
 
 <hr/>
 
 ### 📝 Review Sprint #03
 
-👉 Se programó otro meet con el fin de hacer un cierre del sprint en el cual se dialogó en equipo sobre las
-características actuales del proyecto y posibles mejoras en el frontend (cambiar de lugar funciones,
-acondicionamiento de pagina “sobre”, “carrito”, mejoras en formularios, headers y footers).
-Al finalizar se realizó la retrospectiva correspondiente al sprint.
+👉 Antes de la entrega tuvimos una reunión de cierre la cual se hizo referencia a soluciones a problemas que tuvimos,
+problemas que persistían, nuevas issues para agregar al proyecto (Icon de sitio no se observa, Tipos de letras no se
+muestran correctamente, quitar tablas y datos de la DB), discusiones de posibles mejoras a la entrega actual y una
+restrospectiva de fin del sprint.
 
 
 <hr/>
@@ -493,10 +500,14 @@ Al finalizar se realizó la retrospectiva correspondiente al sprint.
 
 ## 🧐 Terminología
 
-👉 RWD : Responsive web design.
+👉 RWD : Responsive web design (refiere al diseño del sitio para todo tipo de medidas de pantallas).
 
-Aqui si hay alguna palabra o termino tecnico.
+👉 DER : Diagrama de entidad-relacion (refiere a una expresión gráfica del modelo utilizado para el proyecto).
+
+👉 DB :  Database (refiere a la Base de datos).
+
 
 ## 🌱 Finalizaciones a futuro
 
-Aqui cosas por hacer.
+👉 Se logró cerrar un circuito de login/registro/compra/acceso según roles a distintos paneles de usuario y quedaría
+   como plan futuro poder ya usar esa compra que se realizó.
