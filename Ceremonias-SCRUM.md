@@ -1,17 +1,21 @@
 En esta sección se detallaran las ceremonias scrum que se realizaron correspondientes a cada sprint/SCRUM.
 
-# 2022
+# 📅 2022
 
 Sprint/SCRUM correspondientes al año 2022.
 
-## Sprint #00
+##  📝 Sprint #00 
 
 
-### Definir Scrum Master del sprint
+### 👯 Definir Scrum Master del sprint
 
-Por medio de un meet decidimos de mutuo acuerdo que el encargado de este rol sea Juan Ortega.
 
-### Datos del Sprint
+👉 Por medio de un meet decidimos de mutuo acuerdo que el encargado de este rol sea Juan Ortega.
+
+<hr/>
+
+### 📄 Datos del Sprint
+
 
 - Se importó el repositorio: Se copió el repositorio del año pasado (2021) al nuevo para el corriente año (2022).
 
@@ -27,7 +31,11 @@ funcionando.
 - Se agregaron TK, US y Milestones al proyecto en GitHub. También está agregado el Kanban en GitHub en el
 apartado de proyecto.
 
-### Resumen Sprint #00
+<hr/>
+
+### 📝 Resumen Sprint #00
+
+
 
 | N° Sprint            |                             00                              |
 | -------------------- | ------------------------------------------------------------|
@@ -61,52 +69,63 @@ apartado de proyecto.
 |                      |    - En Sprint#01 estará este punto comentado.              |
 |                      |                               |                             |
 
-### Planning Sprint #00
 
-En esta primera reunión del grupo se revisó el ieee830, el GitHub con el proyecto al momento y el requerimiento que
+<hr/>
+
+### 📝 Planning Sprint #00
+
+👉 En esta primera reunión del grupo se revisó el ieee830, el GitHub con el proyecto al momento y el requerimiento que
 se nos solicitó para la primera entrega. Luego de la fase de análisis se empezó con la organización de cómo se iba a
 hacer (para más detalles al inicio del sprint se encuentran las descripciones pertinentes de lo tratado). Esta reunión
 tuvo una duración aproximada de 3hs.
 
-### Daily Sprint #00
 
-Por motivos de tiempo, no pudimos tener reuniones diarias, por lo tanto, decidimos que esta ceremonia se lleve a
+<hr/>
+
+### 📝 Daily Sprint #00
+
+👉 Por motivos de tiempo, no pudimos tener reuniones diarias, por lo tanto, decidimos que esta ceremonia se lleve a
 cabo semanalmente. Aclarado esto, en este sprint dado el bajo nivel de complejidad solo tuvimos un solo encuentro
 en el cual nos actualizamos sobre si alguno había tenido algún inconveniente y se dio por finalizado el mismo al
 completar todos los objetivos dados. 
 
-### Review Sprint #00
 
-Se programó otro meet con el fin de hacer un cierre del sprint en el cual se dialogó en equipo sobre las
+<hr/>
+
+### 📝 Review Sprint #00
+
+👉 Se programó otro meet con el fin de hacer un cierre del sprint en el cual se dialogó en equipo sobre las
 características actuales del proyecto, posibles mejoras y también se decidió posponer una tarea para el siguiente
 sprint debido a una mejor optimización del tiempo si se realizaba de esa manera (ver descripción inicio sprint). 
 
-### Retrospectiva Sprint #00
+
+<hr/>
+
+### 📝 Retrospectiva Sprint #00
 
 ![Tablero Retrospectiva Sprint00](http://imgfz.com/i/zg1E8QI.png)
 
-Detalles
 
-## Sprint #01
-
-Detalles
-
-## Sprint #02
+## 📝 Sprint #01
 
 Detalles
 
-## Sprint #03
+## 📝 Sprint #02
 
 Detalles
 
-## Sprint #04
+## 📝 Sprint #03
 
 Detalles
 
-## Terminología
+## 📝 Sprint #04
+
+Detalles
+
+## 🧐 Terminología
 
 Aqui si hay alguna palabra o termino tecnico.
 
-## Finalizaciones a futuro
+## 🌱 Finalizaciones a futuro
 
 Aqui cosas por hacer.
