@@ -4,7 +4,7 @@ En esta sección se detallaran las ceremonias scrum que se realizaron correspond
 
 Sprint/SCRUM correspondientes al año 2022.
 
-##  📝 Sprint #00 
+##  📄 Sprint #00 
 
 
 ### 👯 Definir Scrum Master del sprint
@@ -14,7 +14,7 @@ Sprint/SCRUM correspondientes al año 2022.
 
 <hr/>
 
-### 📄 Datos del Sprint
+### 📝 Datos del Sprint
 
 
 - Se importó el repositorio: Se copió el repositorio del año pasado (2021) al nuevo para el corriente año (2022).
@@ -107,7 +107,7 @@ sprint debido a una mejor optimización del tiempo si se realizaba de esa manera
 
 <hr/>
 
-## 📝 Sprint #01
+## 📄 Sprint #01
 
 ### 👯 Definir Scrum Master del sprint
 
@@ -116,7 +116,7 @@ sprint debido a una mejor optimización del tiempo si se realizaba de esa manera
 
 <hr/>
 
-### 📄 Datos del Sprint
+### 📝 Datos del Sprint
 
 
 - Implementamos al proyecto Angular como fue requerido.
@@ -209,7 +209,7 @@ Al finalizar se realizó la retrospectiva correspondiente al sprint.
 
 <hr/>
 
-## 📝 Sprint #02
+## 📄 Sprint #02
 
 ### 👯 Definir Scrum Master del sprint
 
@@ -218,7 +218,7 @@ Al finalizar se realizó la retrospectiva correspondiente al sprint.
 
 <hr/>
 
-### 📄 Datos del Sprint
+### 📝 Datos del Sprint
 
 
 - Implementamos al proyecto Angular como fue requerido.
@@ -311,7 +311,7 @@ Al finalizar se realizó la retrospectiva correspondiente al sprint.
 
 <hr/>
 
-## 📝 Sprint #03
+## 📄 Sprint #03
 
 ### 👯 Definir Scrum Master del sprint
 
@@ -320,7 +320,7 @@ Al finalizar se realizó la retrospectiva correspondiente al sprint.
 
 <hr/>
 
-### 📄 Datos del Sprint
+### 📝 Datos del Sprint
 
 
 - Implementamos al proyecto Angular como fue requerido.
@@ -413,7 +413,7 @@ Al finalizar se realizó la retrospectiva correspondiente al sprint.
 
 <hr/>
 
-## 📝 Sprint #04
+## 📄 Sprint #04
 
 ### 👯 Definir Scrum Master del sprint
 
@@ -422,7 +422,7 @@ Al finalizar se realizó la retrospectiva correspondiente al sprint.
 
 <hr/>
 
-### 📄 Datos del Sprint
+### 📝 Datos del Sprint
 
 
 - Implementamos al proyecto Angular como fue requerido.
