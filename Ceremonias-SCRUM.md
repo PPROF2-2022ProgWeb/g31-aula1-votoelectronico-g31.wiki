@@ -400,29 +400,22 @@ restrospectiva de fin del sprint.
 ### 👯 Definir Scrum Master del sprint
 
 
-👉 Por medio de un meet decidimos de mutuo acuerdo que el encargado de este rol sea Hilario Iñigo Menendez Picossi.
+👉 Por medio de un meet decidimos de mutuo acuerdo que el encargado de este rol sea Lucas Bartolone.
 
 <hr/>
 
 ### 📝 Datos del Sprint
 
 
-- Implementamos al proyecto Angular como fue requerido.
+- En el front para completar las validaciones se agregaron las importaciones de angular para poder implementarlas
+y se creó la regla en ts para dejarlas funcionando. El equipo de back también agrego validaciones extra.
 
-- Se revisó estructura web semántica y RWD. Se ajustaron configuraciones para que las nuevas paginas
-funcionaran correctamente en todos los tamaños de pantalla. Se revisó nuevamente todo el sitio quedando sin
-problemas en este apartado solicitado. *Apartado solicitado en Sprint#00 pero se incluyó aquí para manejar mas
-eficientemente el tiempo haciendo este proceso una única vez.
+- Se corrigieron e implementaron mejoras tanto visuales como a nivel de código para el front del sitio web. El sitio
+quedó totalmente compatible con cualquier tamaño de pantalla (rwd). Se agregaron nuevas partes y se cambió
+código para que este todo visualmente optimo según los tiempos de entrega.
 
-- Se agregó página ecommerce. Todavía está en construcción, pero, está con funcionalidades básicas.
-
-- Se implementaron mejoras:
-
-                            • Página personalizada para error al mostrar página no encontrada.
-
-                            • Correcciones a errores menores como colores de botones y tipografías de letra.
-
-                            • Se agregaron accesos al menú del header y footer para la nueva página del ecommerce.
+- En el back se terminaron de conectar el crud de user/admin con los servicios correspondientes y se agregaron
+los roles de usuarios.
 
 
 <hr/>
@@ -434,27 +427,34 @@ eficientemente el tiempo haciendo este proceso una única vez.
 | N° Sprint            |                             04                              |
 | -------------------- | ------------------------------------------------------------|
 |                      |                                                             |
-| Sprint Backlog       |   - Implementamos Angular en todo el proyecto.              |
-|                      |   - Se agregó página ecommerce.                             |
-|                      |   - Se agregó página de error.                              |
-|                      |   - Se corrigieron errores menores.                         |
-|                      |   - Se agregaron accesos en menú del ecommerce.             |
-|                      |   - Se agregó Kanban del actual proyecto.                   |
+| Sprint Backlog       |   - Se agregaron validaciones para formularios del          |
+|                      |     sitio.                                                  |
+|                      |   - Se agrego CRUD funcional de usuarios y productos.       |
+|                      |   - Se agregó pago de carrito con api mercadopago.          |
+|                      |   - Hubo una limpieza de código en html y css actuales.     |
+|                      |   - Se completo sitio en secciones que estaban sin          |
+|                      |     front. Ahora todo el sitio tiene front aplicado.        |
+|                      |   - Se aplico rwd al sitio con las últimas modificaciones.  |
+|                      |                                                             |
+| Responsabilidades    |   - Marcos, Juan y Lucas se encargaron del frontend         | 
+|                      |     del sitio.                                              |
+|                      |   - Flor e Hilario se encargaron backend del sitio.         |
+|                      |   - En grupo se fueron implementando paso a paso las        |
+|                      |     funcionalidades.                                        |
+|                      |   - En grupo se hizo testing y su posterior arreglo.        |
 |                      |                                                             |
 |                      |                                                             |
-| Responsabilidades    |   - Hilario, Florencia y Lucas agregaron angular al         | 
-|                      |     proyecto.                                               |
-|                      |   - Juan y Lucas crearon la página de ecommerce.            |
-|                      |   - Florencia creó la página de error.                      |
-|                      |       Grupo, nos encargamos tanto del testeo como de        |
-|                      |       los arreglos para su solución mediante reunión de     |
-|                      |       meet.                                                 |
+| Calendario           |   - 17/10/2022 a 16/11/2022.                                |
 |                      |                                                             |
-| Calendario           |   - 27/06/2022 a 08/08/2022.                                |
-|                      |                                                             |
-| Inconvenientes       |   -  El tiempo no fue óptimo en la aplicación de angular    |
-|                      |      al proyecto debido a la falta de experiencia en este   |
-|                      |      apartado.                                              |
+| Inconvenientes       |   -  Aplicar la pasarela de pago de mercado pago fue un     |
+|                      |      problema debido a la poca documentación disponible.    |
+|                      |   -  Usar postman para hacer la petición de acuerdo al      |
+|                      |      token.                                                 |
+|                      |   - Configurar los roles de usuarios.                       |
+|                      |   - Agregar imágenes a los productos.                       |
+|                      |   - Agregar las categorías a los productos.                 |
+|                      |    • Todos se solucionaron mediate horas y horas de         |
+|                      |      investigación y luego de ensayo/error.                 |
 |                      |                                                             |
 
 
@@ -462,31 +462,39 @@ eficientemente el tiempo haciendo este proceso una única vez.
 
 ### 📝 Planning Sprint #04
 
-👉 En esta primera reunión del nuevo sprint el grupo repasó el proyecto en su estado al día y el requerimiento que se
-solicitó para la entrega. Al finalizar este paso se empezó la organización de cómo se iba a hacer (para más detalles al
-inicio del sprint se encuentran las descripciones pertinentes de lo tratado). Esta reunión tuvo una duración
-aproximada de 4hs.
+👉 Nuevamente definimos grupos para trabajar más eficientemente, en este caso decidimos mediante meet dividirnos en
+un equipo frontend y otro backend, Marcos, Lucas y Juan en el primer equipo y Flor e Hilario conformaron el
+segundo. Se conformó así debido a que, al ser la entrega final del año, no solo era la entrega del sprint actual, sino
+que también debíamos finalizar otras cosas pendientes y cerrar varias cosas del front entonces era un trabajo que
+demandaba más tiempo. Igualmente, al ir finalizando con las labores tanto el equipo back como front de ser
+necesario íbamos a agregar más gente a determinado equipo.
+Esta reunión duró aproximadamente 4hs.
 
 
 <hr/>
 
 ### 📝 Daily Sprint #04
 
-👉 Por motivos de tiempo, no pudimos tener reuniones diarias, por lo tanto, decidimos que esta ceremonia se lleve a
-cabo semanalmente. Aclarado esto, en este sprint tuvimos varias reuniones debido a la inclusión de la nueva
-tecnología de Angular al proyecto y la inclusión de la revisión de el correcto funcionamiento de todo el código.
-Gracias a estas reuniones pudimos solucionar varios problemas con css, angular y Bootstrap.
-Luego de haber completado todos los objetivos se procedió a la siguiente fase.
+👉 El contenido de este sprint fue grande en cuanto a la implementación y la causa de que era el sprint final de año; Por
+este motivo las reuniones fueron prácticamente diarias con exposición sobre como avanzaba (o si no avanzaba) el
+proyecto.
+Por la importancia de esta entrega final las reuniones no solo fueron casi diariamente, sino que fueron divididas en 2,
+reuniones de todo el equipo y reuniones de los equipos front y back. Las reuniones con el equipo completo tenían
+una duración aproximada de 2hrs cada una mientras que las de cada equipo podían durar más de 6hrs diarias.
+Las reuniones se podrían clasificar en planning para la cual tuvimos 2 reuniones y las otras otras fueron todas para
+reporte grupal y trabajo en equipo.
+En cuanto a las reuniones grupales fueron para trabajar en grupo en base al tema que se tenía que resolver y para ir
+reportando avances diarios.
 
 
 <hr/>
 
 ### 📝 Review Sprint #04
 
-👉 Se programó otro meet con el fin de hacer un cierre del sprint en el cual se dialogó en equipo sobre las
-características actuales del proyecto y posibles mejoras en el frontend (cambiar de lugar funciones,
-acondicionamiento de pagina “sobre”, “carrito”, mejoras en formularios, headers y footers).
-Al finalizar se realizó la retrospectiva correspondiente al sprint.
+👉 Antes de la entrega tuvimos una reunión de cierre en la cual se hizo referencia a finalizar la documentación de
+entrega y ver si había detalles que pulir para la entrega. Además, se cerraron issues que por tiempo no habíamos
+cerrado al momento de concluir cada mejora. Para finalizar como siempre hicimos una retrospectiva sobre la entrega
+final del año.
 
 
 <hr/>
@@ -507,6 +515,8 @@ Al finalizar se realizó la retrospectiva correspondiente al sprint.
 👉 DB :  Database (refiere a la Base de datos).
 
 👉 PC :  Personal computer (refiere a una computadora).
+
+👉 CRUD :  Crea - Read - Update - Delete ( refiere a poder crear/leer/Actualizar/Borrar algo en particular ).
 
 <hr/>
 
