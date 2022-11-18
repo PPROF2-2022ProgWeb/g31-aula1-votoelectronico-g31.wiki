@@ -12,3 +12,8 @@
 ### Mapa del sitio
 
 ![Imagen_Mapa_Sitio](http://imgfz.com/i/z65QrJY.jpeg)
+
+
+### Captura de Ecommerce
+
+![Imagen_Ecommerce](http://imgfz.com/i/OkKb5Pa.png)
